@@ -1,0 +1,5 @@
+﻿resource_id,resource_title,locale,key,status,source_digest,source,current_translation,proposed_translation,notes,approve
+gid://shopify/Product/1,Canvas Tote Bag,fr,title,missing,06703494245542252be8e80d8d5e3057145472e2cbee94e07633cc235a8bd5e0,Canvas Tote Bag,,Cabas en toile,,
+gid://shopify/Product/1,Canvas Tote Bag,fr,body_html,missing,9e520c8375279c37e24e09f88ca6406980114d1c6bac6b153bb25a52e09ef587,"<p>Heavy <strong>cotton</strong> canvas, 38 cm wide.</p>",,"<p>Toile de <strong>coton</strong> épaisse, 38 cm de large.</p>",,
+gid://shopify/Product/2,Market Tote,fr,title,missing,f4a1b1c850390afb86269ec3256fc1bc6a42151876a69c3323a670b5934c13df,Market Tote,,Cabas de marché,,
+gid://shopify/Product/2,Market Tote,fr,body_html,missing,6474078412a9b2690b1106aa8d0e4505b152680d2144a86d182951fdea802af2,<p>Holds 12 kg.</p>,,<p>Supporte 10 kg.</p>,check: Numbers differ from the source.,

@@ -1,0 +1,17 @@
+{
+  "name": "shopify-ai-product-translator",
+  "version": "1.0.0",
+  "description": "Find missing and outdated Shopify product and collection translations, have Claude draft them into a review CSV, and register only the rows you approve.",
+  "main": "src/index.js",
+  "bin": { "sapt": "bin/sapt.js" },
+  "files": ["src", "bin", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["shopify", "translation", "localization", "shopify-markets", "claude", "anthropic", "ai", "shopify-admin-api"],
+  "license": "MIT",
+  "author": "Ecom Swift LLC <support@ecomswiftllc.com>",
+  "homepage": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-translator",
+  "repository": { "type": "git", "url": "git+https://github.com/Ecom-Swift-LLC/shopify-ai-product-translator.git" },
+  "bugs": { "url": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-translator/issues" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.8.0" }
+}
